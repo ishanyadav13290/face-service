@@ -1,0 +1,14 @@
+# DeepFace requires TensorFlow. TensorFlow does not ship wheels for Python 3.14 yet,
+# so pip cannot resolve this file on 3.14. Use Python 3.10–3.13 for this venv, e.g.:
+#   py -3.13 -m venv venv
+#   .\venv\Scripts\Activate.ps1
+#   pip install -U pip
+#   pip install -r requirements.txt
+flask
+flask-cors
+deepface
+torch
+opencv-python
+pillow
+python-dotenv
+tf-keras
